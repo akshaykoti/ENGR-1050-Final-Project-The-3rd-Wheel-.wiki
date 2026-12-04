@@ -1,4 +1,4 @@
-# **The Third Wheel**
+# **Components**
 
 
 OVERVIEW OF PROJECT......
